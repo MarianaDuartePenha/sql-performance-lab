@@ -1,0 +1,1 @@
+"""Interface de entrada (CLI)."""
